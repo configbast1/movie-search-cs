@@ -40,6 +40,9 @@ docker run --rm -it -v "${PWD}:/src" -w /src mcr.microsoft.com/dotnet/sdk:9.0 do
 ```
 
 ## Приклад
+
+![Скріншот роботи](docs/screenshot.png)
+
 ```
 === Пошук інформації про фільм (OMDb) ===
 Введіть назву фільму (англійською): Inception
