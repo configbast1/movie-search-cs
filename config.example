@@ -1,0 +1,14 @@
+# Скопіюйте цей файл у config.env і заповніть своїми значеннями.
+# config.env не потрапляє в git (див. .gitignore).
+
+# Ключ OMDb: https://www.omdbapi.com/apikey.aspx
+OMDB_API_KEY=your_omdb_key
+
+# SMTP (приклад для Gmail; потрібен "пароль застосунку": https://myaccount.google.com/apppasswords)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_address@gmail.com
+SMTP_PASS=your_app_password
+
+# Адресат (за замовчуванням sunmeatrich@gmail.com)
+MAIL_TO=sunmeatrich@gmail.com
